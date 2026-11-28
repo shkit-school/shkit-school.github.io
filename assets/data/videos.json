@@ -1,0 +1,17 @@
+[
+  {
+    "src": "/assets/img/playback_theatre.mp4",
+    "poster": "/assets/img/gal100.webp",
+    "caption": "Плейбэк-театр «Абажур»"
+  },
+  {
+    "src": "/assets/img/promo_1.mp4",
+    "poster": "/assets/img/Theatre1.webp",
+    "caption": "Фотосессия для афиши"
+  },
+  {
+    "src": "/assets/img/1promo_2.mp4",
+    "poster": "/assets/img/theatre2.webp",
+    "caption": "Примерка сценического костюма"
+  }
+]
