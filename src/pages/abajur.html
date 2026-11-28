@@ -1,0 +1,317 @@
+---
+title: "Плейбэк-театр «Абажур» в Челябинске — ШКИТ"
+description: "Плейбэк-театр «Абажур»: импровизация, живые истории зрителей, спектакли без репетиций. Афиша, видео, отзывы. Челябинск."
+---
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    {{HEAD}}
+    <style>
+        /* ===== HERO ===== */
+        .abajur-hero {
+            position: relative;
+            background: var(--ink);
+            color: #fff;
+            padding: clamp(64px, 10vw, 120px) 0 clamp(40px, 6vw, 72px);
+            overflow: hidden;
+        }
+        .abajur-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(80% 60% at 50% 30%, rgba(232,93,93,.15) 0%, rgba(36,36,36,.9) 70%);
+            pointer-events: none;
+        }
+        .abajur-hero .wrap { position: relative; z-index: 1; }
+        .abajur-hero .crumbs {
+            font-size: 13px;
+            color: rgba(255,255,255,.6);
+            margin-bottom: 20px;
+        }
+        .abajur-hero .crumbs a:hover { color: var(--coral-soft); }
+        .abajur-hero h1 {
+            font-size: clamp(32px, 6vw, 64px);
+            color: #fff;
+            max-width: 20ch;
+        }
+        .abajur-hero .lead {
+            font-size: clamp(17px, 2.2vw, 22px);
+            color: rgba(255,255,255,.85);
+            max-width: 60ch;
+            margin: 20px 0 32px;
+            line-height: 1.5;
+        }
+        .abajur-hero .btn { margin-top: 8px; }
+
+        /* ===== КРУПНОЕ ФОТО ===== */
+        .abajur-big-photo {
+            margin: 0;
+            background: var(--ink);
+            overflow: hidden;
+        }
+        .abajur-big-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 70vh;
+            object-fit: cover;
+        }
+
+        /* ===== ОПИСАНИЕ ===== */
+        .abajur-desc { max-width: 820px; margin: 0 auto; }
+        .abajur-desc p { font-size: 17px; line-height: 1.7; color: #4a4a4a; margin-bottom: 16px; }
+        .abajur-desc h2 { font-size: clamp(24px, 3.6vw, 36px); margin-bottom: 20px; }
+
+        /* ===== ГАЛЕРЕЯ 3×2 ===== */
+        .abajur-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 40px;
+        }
+        .abajur-gallery figure {
+            margin: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: var(--ink);
+        }
+        .abajur-gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform .5s var(--ease);
+        }
+        .abajur-gallery figure:hover img { transform: scale(1.05); }
+        @media (max-width: 768px) {
+            .abajur-gallery { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+        }
+        @media (max-width: 480px) {
+            .abajur-gallery { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body id="top">
+    {{METRIKA}}
+    <a class="skip-link" href="#main">К основному содержимому</a>
+
+    {{HEADER}}
+
+    <main id="main" tabindex="-1">
+
+        <!-- ============ HERO ============ -->
+        <section class="abajur-hero">
+            <div class="wrap">
+                <div class="crumbs">
+                    <a href="/">Главная</a> · Плейбэк-театр «Абажур»
+                </div>
+                <h1 class="anim">Плейбэк-театр «Абажур»</h1>
+                <p class="lead anim" data-delay="120">
+                    Театр, где играют вашу жизнь. Без сценария, без репетиций — только вы, ведущий, музыкант и актёры, готовые услышать и отразить вашу историю.
+                </p>
+                <button type="button" class="btn btn--lg anim" data-delay="240" id="abajur-buy-btn">
+                    Купить билет →
+                </button>
+            </div>
+        </section>
+
+        <!-- ============ КРУПНОЕ ФОТО ============ -->
+        <figure class="abajur-big-photo">
+            <img src="/assets/img/abajur/hero.webp"
+                 alt="Перформанс плейбэк-театра «Абажур»"
+                 width="1920" height="1080" fetchpriority="high">
+        </figure>
+
+        <!-- ============ КРАТКОЕ ОПИСАНИЕ + КНОПКА ============ -->
+        <section class="section bg-white">
+            <div class="wrap">
+                <div class="abajur-desc anim">
+                    <p>
+                        «Абажур» — это плейбэк-театр. Здесь не играют выученных пьес. Здесь играют саму жизнь — ту, что прямо сейчас пульсирует в сердцах зрителей. Вы рассказываете историю, ведущий помогает оформить чувство, а актёры и музыкант тут же, без единой репетиции, воплощают её на сцене.
+                    </p>
+                    <p>
+                        Под мягким, уютным светом — словно под абажуром старинной лампы — здесь смеялись и плакали, находили ответы и просто грелись душой. Приходите на огонёк.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ АФИША ============ -->
+        <section class="section bg-paper" id="abajur-afisha">
+            <div class="wrap">
+                <span class="kicker anim">Афиша</span>
+                <h2 class="sec-title anim">Ближайшие перформансы<span class="aside">Каждый спектакль уникален — он рождается здесь и сейчас, из ваших историй.</span></h2>
+
+                <div class="afisha-board anim">
+                    <div class="afisha-grid" id="abajur-afisha-grid" aria-live="polite"></div>
+                    <p class="afisha-hint">
+                        Афиша обновляется. Больше информации — в <a href="https://vk.ru/teatr_abajur" target="_blank" rel="noopener" style="color:var(--coral-ink);font-weight:700">группе «Абажура» ВКонтакте</a>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ПОДРОБНОЕ ОПИСАНИЕ ============ -->
+        <section class="section bg-white">
+            <div class="wrap">
+                <div class="abajur-desc anim">
+                    <h2>Что такое плейбэк-театр?</h2>
+                    <p>
+                        Плейбэк-театр (от англ. <em>playback</em> — «играть обратно») — это форма импровизационного театра, где зрители рассказывают свои истории, а актёры сразу, без подготовки, разыгрывают их на сцене. Здесь нет четвёртой стены, нет заученных ролей и нет «правильного» способа играть.
+                    </p>
+                    <p>
+                        Ведущий (кондуктор) помогает рассказчику оформить чувство в историю, музыкант создаёт атмосферу, а актёры — через метафору, движение, голос — возвращают вам вашу историю, но уже преображённой. Так работает «Абажур».
+                    </p>
+                    <p>
+                        Это не терапия и не развлечение в чистом виде. Это встреча. С собой, с другими, с чем-то большим. После каждого перформанса зрители уходят с ощущением, что их услышали — и это редкое чувство в современном мире.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ВИДЕО ============ -->
+        <section class="section bg-dark" id="abajur-video">
+            <div class="wrap">
+                <span class="kicker anim">Видео</span>
+                <h2 class="sec-title anim">Как это выглядит<span class="aside">Фрагменты перформансов и закулисье «Абажура».</span></h2>
+
+                <div class="video-scroll-hint">
+                    Листай
+                    <span></span>
+                </div>
+
+                <div class="video-slider" id="abajur-video-slider" data-slider data-per-view="3">
+                    <div class="video-track" id="abajur-video-track" data-slider-track>
+                        <!-- видео подгрузятся из videos.json (фильтр theatre=abajur) -->
+                    </div>
+                    <div class="slider-nav video-nav">
+                        <button class="slider-btn" data-slider-prev aria-label="Предыдущее видео">‹</button>
+                        <div class="slider-dots" data-slider-dots aria-hidden="true"></div>
+                        <button class="slider-btn" data-slider-next aria-label="Следующее видео">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ОТЗЫВЫ ============ -->
+        <section class="section bg-white" id="abajur-otzyvy">
+            <div class="wrap">
+                <span class="kicker anim">Отзывы</span>
+                <h2 class="sec-title anim">Что говорят зрители<span class="aside">Живые реакции после перформансов.</span></h2>
+
+                <div class="reviews-scroll-hint">
+                    Листай
+                    <span></span>
+                </div>
+
+                <div class="reviews-slider anim" id="abajur-reviews-slider" data-slider data-per-view="2">
+                    <div class="reviews-track" id="abajur-reviews-track" data-slider-track>
+                        <!-- отзывы подгрузятся из abajur-reviews.json -->
+                    </div>
+                    <div class="slider-nav">
+                        <button class="slider-btn" data-slider-prev aria-label="Предыдущий отзыв">‹</button>
+                        <div class="slider-dots" data-slider-dots aria-hidden="true"></div>
+                        <button class="slider-btn" data-slider-next aria-label="Следующий отзыв">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ГАЛЕРЕЯ 3×2 ============ -->
+        <section class="section bg-dark" id="abajur-gallery">
+            <div class="wrap">
+                <span class="kicker anim">Фото</span>
+                <h2 class="sec-title anim">Атмосфера<span class="aside">Свет, тени, лица — то, что остаётся после перформанса.</span></h2>
+
+                <div class="abajur-gallery anim">
+                    <figure><img src="/assets/img/abajur/photo-1.webp" alt="Перформанс «Абажура» — сцена 1" loading="lazy"></figure>
+                    <figure><img src="/assets/img/abajur/photo-2.webp" alt="Перформанс «Абажура» — сцена 2" loading="lazy"></figure>
+                    <figure><img src="/assets/img/abajur/photo-3.webp" alt="Перформанс «Абажура» — сцена 3" loading="lazy"></figure>
+                    <figure><img src="/assets/img/abajur/photo-4.webp" alt="Перформанс «Абажура» — сцена 4" loading="lazy"></figure>
+                    <figure><img src="/assets/img/abajur/photo-5.webp" alt="Перформанс «Абажура» — сцена 5" loading="lazy"></figure>
+                    <figure><img src="/assets/img/abajur/photo-6.webp" alt="Перформанс «Абажура» — сцена 6" loading="lazy"></figure>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    {{FOOTER}}
+
+    <script src="/assets/js/main.js" defer></script>
+    <script src="/assets/js/abajur.js" defer></script>
+
+    <!-- Единый слайдер (видео + отзывы на этой странице) -->
+    <script>
+    (function () {
+      function initSliders() {
+        if (window.innerWidth <= 768) return;
+        var sliders = document.querySelectorAll('[data-slider]');
+        sliders.forEach(function (slider) {
+          if (slider.dataset.sliderInit === '1') return;
+          var track = slider.querySelector('[data-slider-track]');
+          var prevBtn = slider.querySelector('[data-slider-prev]');
+          var nextBtn = slider.querySelector('[data-slider-next]');
+          var dotsContainer = slider.querySelector('[data-slider-dots]');
+          var slides = track ? track.children : [];
+          if (!track || !prevBtn || !nextBtn || !dotsContainer || !slides.length) return;
+          slider.dataset.sliderInit = '1';
+          var perView = parseInt(slider.getAttribute('data-per-view'), 10) || 1;
+          var currentIndex = 0;
+          function maxIndex() { return Math.max(0, slides.length - perView); }
+          function createDots() {
+            dotsContainer.innerHTML = '';
+            var count = maxIndex() + 1;
+            for (var i = 0; i < count; i++) {
+              var dot = document.createElement('button');
+              dot.classList.add('dot');
+              dot.setAttribute('aria-label', 'Перейти к ' + (i + 1));
+              (function (index) {
+                dot.addEventListener('click', function () { currentIndex = index; update(); });
+              })(i);
+              dotsContainer.appendChild(dot);
+            }
+          }
+          function update() {
+            var slideWidth = track.clientWidth / perView;
+            track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+            var dots = dotsContainer.querySelectorAll('.dot');
+            dots.forEach(function (dot, i) { dot.classList.toggle('active', i === currentIndex); });
+            prevBtn.disabled = currentIndex <= 0;
+            nextBtn.disabled = currentIndex >= maxIndex();
+          }
+          prevBtn.addEventListener('click', function () { if (currentIndex > 0) { currentIndex--; update(); } });
+          nextBtn.addEventListener('click', function () { if (currentIndex < maxIndex()) { currentIndex++; update(); } });
+          window.addEventListener('resize', function () {
+            if (window.innerWidth <= 768) return;
+            var slideWidth = track.clientWidth / perView;
+            track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+          });
+          createDots();
+          update();
+        });
+      }
+      document.addEventListener('DOMContentLoaded', initSliders);
+      document.addEventListener('videos-ready', initSliders);
+      document.addEventListener('abajur-reviews-ready', initSliders);
+      setTimeout(initSliders, 1000);
+    })();
+    </script>
+
+    <!-- Кнопка «Купить билет» — скролл к афише -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var btn = document.getElementById('abajur-buy-btn');
+      var target = document.getElementById('abajur-afisha');
+      if (btn && target) {
+        btn.addEventListener('click', function () {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+    });
+    </script>
+</body>
+</html>
