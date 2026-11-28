@@ -1,6 +1,6 @@
 [
   {
-    "id": "idiotki",
+    "id": "stena",
     "type": "спектакль",
     "title": "«СТЕНА»",
     "date": "2027-01-28",
@@ -49,5 +49,39 @@
     "buttonText": "Скоро в продаже",
     "disabled": true,
     "theatre": "shkit"
-  }
+  },
+  {
+  "id": "abajur-dekabr-2",
+  "type": "перформанс",
+  "title": "«ИСТОРИИ ПОД АБАЖУРОМ»",
+  "date": "2027-01-04",
+  "dateLabel": "1 апреля",
+  "day": "1",
+  "month": "апр",
+  "time": "19:00",
+  "place": "театр «Многогранник»",
+  "short": "Плейбэк театр «АБАЖУР». Новый вечер — новые истории.",
+  "image": "/assets/img/playback02.webp",
+  "link": "",
+  "buttonText": "Скоро в продаже",
+  "disabled": true,
+  "theatre": "abajur"
+},
+{
+  "id": "abajur-dekabr-3",
+  "type": "перформанс",
+  "title": "«ИСТОРИИ ПОД АБАЖУРОМ»",
+  "date": "2027-02-17",
+  "dateLabel": "17 февраля",
+  "day": "17",
+  "month": "фев",
+  "time": "19:00",
+  "place": "театр «Многогранник»",
+  "short": "Плейбэк театр «АБАЖУР». Самый тёплый вечер в самую длинную ночь.",
+  "image": "/assets/img/playback03.webp",
+  "link": "",
+  "buttonText": "Скоро в продаже",
+  "disabled": true,
+  "theatre": "abajur"
+}
 ]
