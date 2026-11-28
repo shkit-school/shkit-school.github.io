@@ -12,8 +12,8 @@
     "short": "Трагикомедия в двух действиях. Итоговая работа театрального проекта \"Давай сыграем жизнь\"",
     "image": "/assets/img/stena.webp",
     "link": "https://chel.kassy.ru/events/teatr/2-56601/",
-    "buttonText": "Купить билет",
-    "disabled": false
+    "buttonText": "Скоро в продаже",
+    "disabled": true
   },
   {
     "id": "istorii-pod-abazhurom",
