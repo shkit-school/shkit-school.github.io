@@ -13,7 +13,8 @@
     "image": "/assets/img/stena.webp",
     "link": "https://chel.kassy.ru/events/teatr/2-56601/",
     "buttonText": "Скоро в продаже",
-    "disabled": true
+    "disabled": true,
+    "theatre": "shkit"
   },
   {
     "id": "istorii-pod-abazhurom",
@@ -29,7 +30,8 @@
     "image": "/assets/img/playback01.webp",
     "link": "https://chel.kassy.ru/events/teatr/2-55861/",
     "buttonText": "Купить билет",
-    "disabled": false
+    "disabled": false,
+    "theatre": "abajur"
   },
   {
     "id": "otchet-pokaz",
@@ -45,6 +47,7 @@
     "image": "/assets/img/acter10.webp",
     "link": "",
     "buttonText": "Скоро в продаже",
-    "disabled": true
+    "disabled": true,
+    "theatre": "shkit"
   }
 ]
