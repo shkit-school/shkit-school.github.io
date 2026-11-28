@@ -431,18 +431,20 @@
 })();
 
 /* ============================================================
-   КАСТОМНЫЙ ПЛЕЕР ВИДЕО
+   КАСТОМНЫЙ ПЛЕЕР ВИДЕО (инициализация по запросу)
    ============================================================ */
-(function () {
-  'use strict';
+window.SHKIT = window.SHKIT || {};
 
+window.SHKIT.initVideoPlayers = function () {
   var wraps = document.querySelectorAll('[data-video-wrap]');
 
   wraps.forEach(function (wrap) {
+    if (wrap.dataset.playerInit === '1') return;
+    wrap.dataset.playerInit = '1';
+
     var video = wrap.querySelector('video');
     var playBtn = wrap.querySelector('.video-play');
     var pauseBtn = wrap.querySelector('.video-pause');
-
     if (!video || !playBtn || !pauseBtn) return;
 
     function play() { video.play(); }
@@ -462,7 +464,6 @@
     var progressBar = wrap.querySelector('.video-progress-bar');
 
     if (progress && progressBar) {
-
       video.addEventListener('timeupdate', function () {
         if (!video.duration) return;
         var percent = (video.currentTime / video.duration) * 100;
@@ -474,9 +475,7 @@
         var rect = progress.getBoundingClientRect();
         var x = (e.clientX || (e.touches && e.touches[0].clientX)) - rect.left;
         var percent = Math.max(0, Math.min(1, x / rect.width));
-        if (video.duration) {
-          video.currentTime = percent * video.duration;
-        }
+        if (video.duration) video.currentTime = percent * video.duration;
       }
 
       progress.addEventListener('click', seek);
@@ -527,7 +526,10 @@
       try { video.load(); } catch (e) {}
     });
   });
-})();
+};
+
+// первичная инициализация (для видео, которые уже есть в HTML)
+window.SHKIT.initVideoPlayers();
 
 /* ============================================================
    ОСТАНОВКА ВИДЕО ПРИ СВАЙПЕ
@@ -567,5 +569,4 @@
     clearTimeout(timer);
     timer = setTimeout(pauseOffscreen, 150);
   }, { passive: true });
-
 })();
