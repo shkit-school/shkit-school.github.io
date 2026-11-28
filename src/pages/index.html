@@ -376,8 +376,9 @@ description: "Актёрские курсы и театральная студи
             <span></span>
         </div>
 
-        <div class="video-slider" id="video-slider">
-            <div class="video-track" id="video-track">
+        <div class="video-slider" id="video-slider" data-slider data-per-view="3">
+            <div class="video-track" id="video-track" data-slider-track>
+
                 <figure class="video-item">
                     <div class="video-wrap" data-video-wrap>
                         <video src="/assets/img/playback_theatre.mp4" poster="/assets/img/gal100.webp" preload="metadata" playsinline>
@@ -431,145 +432,146 @@ description: "Актёрские курсы и театральная студи
                     </div>
                     <figcaption class="video-caption">Примерка сценического костюма</figcaption>
                 </figure>
+
             </div>
 
             <div class="slider-nav video-nav">
-                <button class="slider-btn" data-video-direction="prev" aria-label="Предыдущее видео">‹</button>
-                <div class="slider-dots" aria-hidden="true"></div>
-                <button class="slider-btn" data-video-direction="next" aria-label="Следующее видео">›</button>
+                <button class="slider-btn" data-slider-prev aria-label="Предыдущее видео">‹</button>
+                <div class="slider-dots" data-slider-dots aria-hidden="true"></div>
+                <button class="slider-btn" data-slider-next aria-label="Следующее видео">›</button>
             </div>
         </div>
     </div>
 </section>
     
         <!-- ============ 9. ОТЗЫВЫ ============ -->
-        <section class="section bg-white" id="otzyvy">
-            <div class="wrap">
-                <span class="kicker anim">Отзывы</span>
-                <h2 class="sec-title anim">Что о нас говорят<span class="aside">Честно, без цензуры и причёсывания.</span></h2>
-                <div class="reviews-scroll-hint">
-                    Листай
-                    <span></span>
-                </div>
-                <div class="reviews-slider anim" data-stagger="90" id="reviews-slider">
-                    <div class="reviews-track" id="reviews-track">
+<section class="section bg-white" id="otzyvy">
+    <div class="wrap">
+        <span class="kicker anim">Отзывы</span>
+        <h2 class="sec-title anim">Что о нас говорят<span class="aside">Честно, без цензуры и причёсывания.</span></h2>
+        <div class="reviews-scroll-hint">
+            Листай
+            <span></span>
+        </div>
+        <div class="reviews-slider anim" data-stagger="90" id="reviews-slider" data-slider data-per-view="2">
+            <div class="reviews-track" id="reviews-track" data-slider-track>
 
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Дочь удивила всех — на сцене с полным залом пришлось импровизировать, когда партнёр не успел переодеться. Зал был в восторге! Педагоги сказали: «Растёт настоящая артистка». Это уже третья большая сцена города — и она справляется всё увереннее. ШКИТ даёт ей возможность проявляться, доверяет сложные роли, учит не бояться и находить выход из любой ситуации. Горжусь и бесконечно благодарна!</p>
-                                <div class="review-author"><div class="review-ava">И</div><div class="review-who"><b>Ирина П</b><span>мама Веи, 10 лет</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--coral">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Сын стеснялся даже в магазине спросить, где хлеб. Через полгода сам вызвался читать стихи на школьном конкурсе. Я чуть не упала. Спасибо, ШКИТ, вы делаете магию.</p>
-                                <div class="review-author"><div class="review-ava">О</div><div class="review-who"><b>Ольга А</b><span>мама Артёма, 7 лет</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Готовился к поступлению в театральный. Боялся — не то слово. Здесь меня не просто натаскали по программе, а реально вложили в голову, что я смогу. Поступил на бюджет. До сих пор не верю, но факт.</p>
-                                <div class="review-author"><div class="review-ava">В</div><div class="review-who"><b>Василий К</b><span>выпускник ШКИТ</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--coral">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>ШКИТ дал мне базу, которую я использую до сих пор: грамотную речь, уверенность в общении и умение проявлять эмоции. Здесь я нашла вторую семью — людей, которые всегда поддержат. Каждое занятие — новые эмоции и опыт. Я пришла в ШКИТ, когда моя личность только формировалась, и школа стала для меня домом. До сих пор я применяю всё, чему научилась — в жизни, в общении, в профессии. Я люблю ШКИТ и счастлива, что он был в моей жизни!</p>
-                                <div class="review-author"><div class="review-ava">Д</div><div class="review-who"><b>Дарья М</b><span>выпускница ШКИТ</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Участие в проекте — это гигантский шаг! Через три месяца друзья сказали: «Это просто АХ!» Я ждала каждую репетицию. Атмосфера, коллектив, люди, которые хотят показать себя на сцене, — это бесценно. Проект помогает даже в работе: появились «театральные» паузы в переговорах!</p>
-                                <div class="review-author"><div class="review-ava">А</div><div class="review-who"><b>Анна В, 28 лет</b><span>проект «Давай сыграем жизнь»</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--coral">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Участие в проекте — как открыть новую мышцу внутри. Учишься не играть, а быть. Исследуешь себя, примеряешь роль — и вдруг понимаешь боль героя, она звучит в тебе. Это настоящая терапия Души.</p>
-                                <div class="review-author"><div class="review-ava">О</div><div class="review-who"><b>Ольга З, 39 лет</b><span>проект «Давай сыграем жизнь»</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Премьера — это не про «всё должно быть идеально». Это про «всё идёт как идёт, а мы держимся и играем». А тем, кто всё ещё думает: «Я точно не смогу», спешу обрадовать: сможете! Мы ведь это сделали!</p>
-                                <div class="review-author"><div class="review-ava">Т</div><div class="review-who"><b>Татьяна В, 53 года</b><span>проект «Давай сыграем жизнь»</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--coral">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Мы не играем — мы проживаем свои роли. Проект помог мне раскрыться и позволить себе больше, чем я думала. Доверьтесь, откройтесь, не бойтесь быть собой — это про настоящую жизнь!</p>
-                                <div class="review-author"><div class="review-ava">С</div><div class="review-who"><b>Светлана Б, 48 лет</b><span>проект «Давай сыграем жизнь»</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Это был волнительный финал, который превзошёл все ожидания: Гран-при! Роль была сложной, но пара фраз режиссёра перед выходом изменили всё. Самая большая магия театра — проживать чужую жизнь как свою. Перестать контролировать, забыть о себе. Спектакль получился сложным, насыщенным, поэтичным.</p>
-                                <div class="review-author"><div class="review-ava">А</div><div class="review-who"><b>Алена И, 44 года</b><span>проект «Магия слов»</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--coral">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Сначала ты не понимаешь, но именно путь — самое ценное. А результат превзошёл все ожидания: ГРАН-ПРИ — наше! Лучшее случается, когда совсем не ждёшь. Магия слов — это действительно волшебство!</p>
-                                <div class="review-author"><div class="review-ava">Е</div><div class="review-who"><b>Елена П, 35 лет</b><span>проект «Магия слов»</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Театр плейбэк «Абажур» — это не классический вечер за просмотром спектакля, а живое и непосредственное участие, где зритель — главный герой. Актеры разыгрывают истории так, как они им представляются, без подготовки. Удивительно, но получается ансамбль. Все зрители остались очень довольны и получили новое понимание происходящего.</p>
-                                <div class="review-author"><div class="review-ava">С</div><div class="review-who"><b>Светлана М</b><span>зритель перформанса</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--coral">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Четыре года назад я впервые попала на перформанс «Абажура» — и поняла: это моё. Каждый спектакль уникален, рождается из историй зрителей. После каждой встречи выходишь обновлённой, с лёгкостью внутри. Огромная благодарность актёрам за это волшебство!</p>
-                                <div class="review-author"><div class="review-ava">С</div><div class="review-who"><b>Светлана К</b><span>зритель перформанса</span></div></div>
-                            </div>
-                        </div>
-
-                        <div class="review-slide">
-                            <div class="review review--dark">
-                                <span class="quote-mark" aria-hidden="true">”</span>
-                                <p>Пришла на репетицию с дрожащими руками — и сыграла премьеру. Думала, это будет красивый эпизод. А это стала эпоха. История растёт вместе с нами: спустя год — новый партнёр, обновлённый сценарий, снова аншлаг. Счастлива пригласить вас на новые главы.</p>
-                                <div class="review-author"><div class="review-ava">Т</div><div class="review-who"><b>Татьяна М</b><span>проект «Мой бенефис»</span></div></div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <div class="slider-nav" id="slider-nav">
-                        <button class="slider-btn" data-direction="prev" aria-label="Предыдущие отзывы">‹</button>
-                        <div class="slider-dots" aria-hidden="true"></div>
-                        <button class="slider-btn" data-direction="next" aria-label="Следующие отзывы">›</button>
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Дочь удивила всех — на сцене с полным залом пришлось импровизировать, когда партнёр не успел переодеться. Зал был в восторге! Педагоги сказали: «Растёт настоящая артистка». Это уже третья большая сцена города — и она справляется всё увереннее. ШКИТ даёт ей возможность проявляться, доверяет сложные роли, учит не бояться и находить выход из любой ситуации. Горжусь и бесконечно благодарна!</p>
+                        <div class="review-author"><div class="review-ava">И</div><div class="review-who"><b>Ирина П</b><span>мама Веи, 10 лет</span></div></div>
                     </div>
                 </div>
 
-                <p class="reviews-foot anim">Это не всё. Мы могли бы заполнить отзывами весь сайт — но лучше вы придёте и напишете свой.</p>
+                <div class="review-slide">
+                    <div class="review review--coral">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Сын стеснялся даже в магазине спросить, где хлеб. Через полгода сам вызвался читать стихи на школьном конкурсе. Я чуть не упала. Спасибо, ШКИТ, вы делаете магию.</p>
+                        <div class="review-author"><div class="review-ava">О</div><div class="review-who"><b>Ольга А</b><span>мама Артёма, 7 лет</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Готовился к поступлению в театральный. Боялся — не то слово. Здесь меня не просто натаскали по программе, а реально вложили в голову, что я смогу. Поступил на бюджет. До сих пор не верю, но факт.</p>
+                        <div class="review-author"><div class="review-ava">В</div><div class="review-who"><b>Василий К</b><span>выпускник ШКИТ</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--coral">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>ШКИТ дал мне базу, которую я использую до сих пор: грамотную речь, уверенность в общении и умение проявлять эмоции. Здесь я нашла вторую семью — людей, которые всегда поддержат. Каждое занятие — новые эмоции и опыт. Я пришла в ШКИТ, когда моя личность только формировалась, и школа стала для меня домом. До сих пор я применяю всё, чему научилась — в жизни, в общении, в профессии. Я люблю ШКИТ и счастлива, что он был в моей жизни!</p>
+                        <div class="review-author"><div class="review-ava">Д</div><div class="review-who"><b>Дарья М</b><span>выпускница ШКИТ</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Участие в проекте — это гигантский шаг! Через три месяца друзья сказали: «Это просто АХ!» Я ждала каждую репетицию. Атмосфера, коллектив, люди, которые хотят показать себя на сцене, — это бесценно. Проект помогает даже в работе: появились «театральные» паузы в переговорах!</p>
+                        <div class="review-author"><div class="review-ava">А</div><div class="review-who"><b>Анна В, 28 лет</b><span>проект «Давай сыграем жизнь»</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--coral">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Участие в проекте — как открыть новую мышцу внутри. Учишься не играть, а быть. Исследуешь себя, примеряешь роль — и вдруг понимаешь боль героя, она звучит в тебе. Это настоящая терапия Души.</p>
+                        <div class="review-author"><div class="review-ava">О</div><div class="review-who"><b>Ольга З, 39 лет</b><span>проект «Давай сыграем жизнь»</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Премьера — это не про «всё должно быть идеально». Это про «всё идёт как идёт, а мы держимся и играем». А тем, кто всё ещё думает: «Я точно не смогу», спешу обрадовать: сможете! Мы ведь это сделали!</p>
+                        <div class="review-author"><div class="review-ava">Т</div><div class="review-who"><b>Татьяна В, 53 года</b><span>проект «Давай сыграем жизнь»</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--coral">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Мы не играем — мы проживаем свои роли. Проект помог мне раскрыться и позволить себе больше, чем я думала. Доверьтесь, откройтесь, не бойтесь быть собой — это про настоящую жизнь!</p>
+                        <div class="review-author"><div class="review-ava">С</div><div class="review-who"><b>Светлана Б, 48 лет</b><span>проект «Давай сыграем жизнь»</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Это был волнительный финал, который превзошёл все ожидания: Гран-при! Роль была сложной, но пара фраз режиссёра перед выходом изменили всё. Самая большая магия театра — проживать чужую жизнь как свою. Перестать контролировать, забыть о себе. Спектакль получился сложным, насыщенным, поэтичным.</p>
+                        <div class="review-author"><div class="review-ava">А</div><div class="review-who"><b>Алена И, 44 года</b><span>проект «Магия слов»</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--coral">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Сначала ты не понимаешь, но именно путь — самое ценное. А результат превзошёл все ожидания: ГРАН-ПРИ — наше! Лучшее случается, когда совсем не ждёшь. Магия слов — это действительно волшебство!</p>
+                        <div class="review-author"><div class="review-ava">Е</div><div class="review-who"><b>Елена П, 35 лет</b><span>проект «Магия слов»</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Театр плейбэк «Абажур» — это не классический вечер за просмотром спектакля, а живое и непосредственное участие, где зритель — главный герой. Актеры разыгрывают истории так, как они им представляются, без подготовки. Удивительно, но получается ансамбль. Все зрители остались очень довольны и получили новое понимание происходящего.</p>
+                        <div class="review-author"><div class="review-ava">С</div><div class="review-who"><b>Светлана М</b><span>зритель перформанса</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--coral">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Четыре года назад я впервые попала на перформанс «Абажура» — и поняла: это моё. Каждый спектакль уникален, рождается из историй зрителей. После каждой встречи выходишь обновлённой, с лёгкостью внутри. Огромная благодарность актёрам за это волшебство!</p>
+                        <div class="review-author"><div class="review-ava">С</div><div class="review-who"><b>Светлана К</b><span>зритель перформанса</span></div></div>
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review review--dark">
+                        <span class="quote-mark" aria-hidden="true">”</span>
+                        <p>Пришла на репетицию с дрожащими руками — и сыграла премьеру. Думала, это будет красивый эпизод. А это стала эпоха. История растёт вместе с нами: спустя год — новый партнёр, обновлённый сценарий, снова аншлаг. Счастлива пригласить вас на новые главы.</p>
+                        <div class="review-author"><div class="review-ava">Т</div><div class="review-who"><b>Татьяна М</b><span>проект «Мой бенефис»</span></div></div>
+                    </div>
+                </div>
+
             </div>
-        </section>
+
+            <div class="slider-nav" id="slider-nav">
+                <button class="slider-btn" data-slider-prev aria-label="Предыдущие отзывы">‹</button>
+                <div class="slider-dots" data-slider-dots aria-hidden="true"></div>
+                <button class="slider-btn" data-slider-next aria-label="Следующие отзывы">›</button>
+            </div>
+        </div>
+
+        <p class="reviews-foot anim">Это не всё. Мы могли бы заполнить отзывами весь сайт — но лучше вы придёте и напишете свой.</p>
+    </div>
+</section>
 
         <!-- ============ 10. СОМНЕНИЯ ============ -->
         <section class="section bg-dark doubt">
@@ -750,120 +752,129 @@ description: "Актёрские курсы и театральная студи
 
     {{FOOTER}}
 
-    <script src="/assets/js/main.js" defer></script>
-    <script src="/assets/js/afisha.js" defer></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            var slider = document.getElementById('reviews-slider');
-            var track = document.getElementById('reviews-track');
-            var prevBtn = document.querySelector('[data-direction="prev"]');
-            var nextBtn = document.querySelector('[data-direction="next"]');
-            var dotsContainer = document.querySelector('.slider-dots');
-            var slides = document.querySelectorAll('.review-slide');
+<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/afisha.js" defer></script>
 
-            if (slider && track && prevBtn && nextBtn && dotsContainer && slides.length) {
-                var currentIndex = 0;
-                var slidesPerView = window.innerWidth > 768 ? 3 : 1;
+<!-- ============================================================
+     ЕДИНЫЙ СЛАЙДЕР (видео + отзывы, только десктоп)
+     ============================================================ -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.innerWidth <= 768) return;
 
-                function createDots() {
-                    dotsContainer.innerHTML = '';
-                    var dotsCount = Math.ceil(slides.length / slidesPerView);
-                    for (var i = 0; i < dotsCount; i++) {
-                        var dot = document.createElement('button');
-                        dot.classList.add('dot');
-                        dot.setAttribute('aria-label', 'Перейти к отзыву ' + (i * slidesPerView + 1));
-                        (function(index) {
-                            dot.addEventListener('click', function() {
-                                currentIndex = index * slidesPerView;
-                                updateSlider();
-                            });
-                        })(i);
-                        dotsContainer.appendChild(dot);
-                    }
-                }
+  var sliders = document.querySelectorAll('[data-slider]');
 
-                function updateSlider() {
-                    if (window.innerWidth <= 768) return;
-                    var slideWidth = track.clientWidth / slidesPerView;
-                    track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+  sliders.forEach(function (slider) {
+    var track = slider.querySelector('[data-slider-track]');
+    var prevBtn = slider.querySelector('[data-slider-prev]');
+    var nextBtn = slider.querySelector('[data-slider-next]');
+    var dotsContainer = slider.querySelector('[data-slider-dots]');
+    var slides = track ? track.children : [];
+    if (!track || !prevBtn || !nextBtn || !dotsContainer || !slides.length) return;
 
-                    var dots = dotsContainer.querySelectorAll('.dot');
-                    var activeDotIndex = Math.floor(currentIndex / slidesPerView);
-                    dots.forEach(function(dot, i) {
-                        dot.classList.toggle('active', i === activeDotIndex);
-                    });
-                }
+    var perView = parseInt(slider.getAttribute('data-per-view'), 10) || 1;
+    var currentIndex = 0;
 
-                function prev() {
-                    currentIndex -= slidesPerView;
-                    if (currentIndex < 0) currentIndex = slides.length - slidesPerView;
-                    updateSlider();
-                }
+    function maxIndex() {
+      return Math.max(0, slides.length - perView);
+    }
 
-                function next() {
-                    currentIndex += slidesPerView;
-                    if (currentIndex >= slides.length) currentIndex = 0;
-                    updateSlider();
-                }
+    function createDots() {
+      dotsContainer.innerHTML = '';
+      var count = maxIndex() + 1;
+      for (var i = 0; i < count; i++) {
+        var dot = document.createElement('button');
+        dot.classList.add('dot');
+        dot.setAttribute('aria-label', 'Перейти к ' + (i + 1));
+        (function (index) {
+          dot.addEventListener('click', function () {
+            currentIndex = index;
+            update();
+          });
+        })(i);
+        dotsContainer.appendChild(dot);
+      }
+    }
 
-                prevBtn.addEventListener('click', prev);
-                nextBtn.addEventListener('click', next);
+    function update() {
+      var slideWidth = track.clientWidth / perView;
+      track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
 
-                window.addEventListener('resize', function() {
-                    slidesPerView = window.innerWidth > 768 ? 2 : 1;
-                    createDots();
-                    updateSlider();
-                });
+      var dots = dotsContainer.querySelectorAll('.dot');
+      dots.forEach(function (dot, i) {
+        dot.classList.toggle('active', i === currentIndex);
+      });
 
-                createDots();
-                updateSlider();
-            }
-        });
-    </script>
+      prevBtn.disabled = currentIndex <= 0;
+      nextBtn.disabled = currentIndex >= maxIndex();
+    }
 
-    <script>
-        (function () {
-            var wrap = document.getElementById('map-wrap');
-            var iframe = document.getElementById('map-iframe');
-            var activator = document.getElementById('map-activator');
+    prevBtn.addEventListener('click', function () {
+      if (currentIndex > 0) { currentIndex--; update(); }
+    });
 
-            if (!wrap || !iframe || !activator) return;
+    nextBtn.addEventListener('click', function () {
+      if (currentIndex < maxIndex()) { currentIndex++; update(); }
+    });
 
-            function isMobile() {
-                return window.innerWidth <= 768;
-            }
+    window.addEventListener('resize', function () {
+      if (window.innerWidth <= 768) return;
+      var slideWidth = track.clientWidth / perView;
+      track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+    });
 
-            function setMapState() {
-                if (isMobile()) {
-                    iframe.style.pointerEvents = 'none';
-                    activator.style.display = 'block';
-                } else {
-                    iframe.style.pointerEvents = 'auto';
-                    activator.style.display = 'none';
-                }
-            }
+    createDots();
+    update();
+  });
+});
+</script>
 
-            var sleepTimer = null;
+<!-- ============================================================
+     КАРТА (оставлено как было)
+     ============================================================ -->
+<script>
+(function () {
+    var wrap = document.getElementById('map-wrap');
+    var iframe = document.getElementById('map-iframe');
+    var activator = document.getElementById('map-activator');
 
-            function sleepMap() {
-                if (!isMobile()) return;
-                iframe.style.pointerEvents = 'none';
-                activator.style.display = 'block';
-            }
+    if (!wrap || !iframe || !activator) return;
 
-            function wakeMap() {
-                if (!isMobile()) return;
-                iframe.style.pointerEvents = 'auto';
-                activator.style.display = 'none';
-                clearTimeout(sleepTimer);
-                sleepTimer = setTimeout(sleepMap, 5000);
-            }
+    function isMobile() {
+        return window.innerWidth <= 768;
+    }
 
-            activator.addEventListener('click', wakeMap);
+    function setMapState() {
+        if (isMobile()) {
+            iframe.style.pointerEvents = 'none';
+            activator.style.display = 'block';
+        } else {
+            iframe.style.pointerEvents = 'auto';
+            activator.style.display = 'none';
+        }
+    }
 
-            setMapState();
-            window.addEventListener('resize', setMapState);
-        })();
-    </script>
+    var sleepTimer = null;
+
+    function sleepMap() {
+        if (!isMobile()) return;
+        iframe.style.pointerEvents = 'none';
+        activator.style.display = 'block';
+    }
+
+    function wakeMap() {
+        if (!isMobile()) return;
+        iframe.style.pointerEvents = 'auto';
+        activator.style.display = 'none';
+        clearTimeout(sleepTimer);
+        sleepTimer = setTimeout(sleepMap, 5000);
+    }
+
+    activator.addEventListener('click', wakeMap);
+
+    setMapState();
+    window.addEventListener('resize', setMapState);
+})();
+</script>
 </body>
 </html>
