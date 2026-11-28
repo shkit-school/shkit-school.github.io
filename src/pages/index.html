@@ -706,76 +706,87 @@ description: "Актёрские курсы и театральная студи
      ЕДИНЫЙ СЛАЙДЕР (видео + отзывы, только десктоп)
      ============================================================ -->
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-  if (window.innerWidth <= 768) return;
+(function () {
+  function initSliders() {
+    if (window.innerWidth <= 768) return;
 
-  var sliders = document.querySelectorAll('[data-slider]');
+    var sliders = document.querySelectorAll('[data-slider]');
 
-  sliders.forEach(function (slider) {
-    var track = slider.querySelector('[data-slider-track]');
-    var prevBtn = slider.querySelector('[data-slider-prev]');
-    var nextBtn = slider.querySelector('[data-slider-next]');
-    var dotsContainer = slider.querySelector('[data-slider-dots]');
-    var slides = track ? track.children : [];
-    if (!track || !prevBtn || !nextBtn || !dotsContainer || !slides.length) return;
+    sliders.forEach(function (slider) {
+      if (slider.dataset.sliderInit === '1') return;
 
-    var perView = parseInt(slider.getAttribute('data-per-view'), 10) || 1;
-    var currentIndex = 0;
+      var track = slider.querySelector('[data-slider-track]');
+      var prevBtn = slider.querySelector('[data-slider-prev]');
+      var nextBtn = slider.querySelector('[data-slider-next]');
+      var dotsContainer = slider.querySelector('[data-slider-dots]');
+      var slides = track ? track.children : [];
 
-    function maxIndex() {
-      return Math.max(0, slides.length - perView);
-    }
+      if (!track || !prevBtn || !nextBtn || !dotsContainer || !slides.length) return;
 
-    function createDots() {
-      dotsContainer.innerHTML = '';
-      var count = maxIndex() + 1;
-      for (var i = 0; i < count; i++) {
-        var dot = document.createElement('button');
-        dot.classList.add('dot');
-        dot.setAttribute('aria-label', 'Перейти к ' + (i + 1));
-        (function (index) {
-          dot.addEventListener('click', function () {
-            currentIndex = index;
-            update();
-          });
-        })(i);
-        dotsContainer.appendChild(dot);
+      slider.dataset.sliderInit = '1';
+
+      var perView = parseInt(slider.getAttribute('data-per-view'), 10) || 1;
+      var currentIndex = 0;
+
+      function maxIndex() {
+        return Math.max(0, slides.length - perView);
       }
-    }
 
-    function update() {
-      var slideWidth = track.clientWidth / perView;
-      track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+      function createDots() {
+        dotsContainer.innerHTML = '';
+        var count = maxIndex() + 1;
+        for (var i = 0; i < count; i++) {
+          var dot = document.createElement('button');
+          dot.classList.add('dot');
+          dot.setAttribute('aria-label', 'Перейти к ' + (i + 1));
+          (function (index) {
+            dot.addEventListener('click', function () {
+              currentIndex = index;
+              update();
+            });
+          })(i);
+          dotsContainer.appendChild(dot);
+        }
+      }
 
-      var dots = dotsContainer.querySelectorAll('.dot');
-      dots.forEach(function (dot, i) {
-        dot.classList.toggle('active', i === currentIndex);
+      function update() {
+        var slideWidth = track.clientWidth / perView;
+        track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+
+        var dots = dotsContainer.querySelectorAll('.dot');
+        dots.forEach(function (dot, i) {
+          dot.classList.toggle('active', i === currentIndex);
+        });
+
+        prevBtn.disabled = currentIndex <= 0;
+        nextBtn.disabled = currentIndex >= maxIndex();
+      }
+
+      prevBtn.addEventListener('click', function () {
+        if (currentIndex > 0) { currentIndex--; update(); }
       });
 
-      prevBtn.disabled = currentIndex <= 0;
-      nextBtn.disabled = currentIndex >= maxIndex();
-    }
+      nextBtn.addEventListener('click', function () {
+        if (currentIndex < maxIndex()) { currentIndex++; update(); }
+      });
 
-    prevBtn.addEventListener('click', function () {
-      if (currentIndex > 0) { currentIndex--; update(); }
+      window.addEventListener('resize', function () {
+        if (window.innerWidth <= 768) return;
+        var slideWidth = track.clientWidth / perView;
+        track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
+      });
+
+      createDots();
+      update();
     });
+  }
 
-    nextBtn.addEventListener('click', function () {
-      if (currentIndex < maxIndex()) { currentIndex++; update(); }
-    });
-
-    window.addEventListener('resize', function () {
-      if (window.innerWidth <= 768) return;
-      var slideWidth = track.clientWidth / perView;
-      track.style.transform = 'translateX(-' + (currentIndex * slideWidth) + 'px)';
-    });
-
-    createDots();
-    update();
-  });
-});
+  document.addEventListener('DOMContentLoaded', initSliders);
+  document.addEventListener('videos-ready', initSliders);
+  setTimeout(initSliders, 1000);
+})();
 </script>
-
+    
 <!-- ============================================================
      КАРТА (оставлено как было)
      ============================================================ -->
