@@ -1,8 +1,8 @@
 /* ============================================================
-   abajur.js — рендер афиши, видео и отзывов для страницы «Абажур»
+   abajur.js — рендер афиши и видео для страницы «Абажур»
    - фильтрует afisha.json по theatre === "abajur"
    - фильтрует videos.json по theatre === "abajur"
-   - грузит отзывы из abajur-reviews.json
+   - отзывы — в HTML (не из JSON)
    ============================================================ */
 (function () {
   'use strict';
@@ -91,35 +91,13 @@
     var track = document.getElementById('abajur-video-track');
     if (!track) return;
     var filtered = videos.filter(function (v) { return v.theatre === 'abajur'; });
-    if (!filtered.length) filtered = videos; // fallback: если не отфильтровалось
+    if (!filtered.length) filtered = videos;
     track.innerHTML = filtered.map(itemHtml).join('');
 
     if (window.SHKIT && typeof window.SHKIT.initVideoPlayers === 'function') {
       window.SHKIT.initVideoPlayers();
     }
     document.dispatchEvent(new CustomEvent('videos-ready'));
-  }
-
-  /* ---------- ОТЗЫВЫ ---------- */
-  function reviewHtml(r) {
-    var mod = r.mod === 'coral' ? ' review--coral' : ' review--dark';
-    return '<div class="review-slide">' +
-      '<div class="review' + mod + '">' +
-        '<span class="quote-mark" aria-hidden="true">”</span>' +
-        '<p>' + escapeHtml(r.text) + '</p>' +
-        '<div class="review-author">' +
-          '<div class="review-ava">' + escapeHtml(r.initial || '?') + '</div>' +
-          '<div class="review-who"><b>' + escapeHtml(r.name) + '</b><span>' + escapeHtml(r.meta || '') + '</span></div>' +
-        '</div>' +
-      '</div>' +
-    '</div>';
-  }
-
-  function renderReviews(reviews) {
-    var track = document.getElementById('abajur-reviews-track');
-    if (!track) return;
-    track.innerHTML = reviews.map(reviewHtml).join('');
-    document.dispatchEvent(new CustomEvent('abajur-reviews-ready'));
   }
 
   /* ---------- INIT ---------- */
@@ -135,12 +113,6 @@
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(renderVideos)
       .catch(function (err) { console.error('Видео Абажура:', err); });
-
-    // Отзывы
-    fetch('/assets/data/abajur-reviews.json', { cache: 'no-cache' })
-      .then(function (r) { return r.ok ? r.json() : []; })
-      .then(renderReviews)
-      .catch(function (err) { console.error('Отзывы Абажура:', err); });
   }
 
   if (document.readyState === 'loading') {
