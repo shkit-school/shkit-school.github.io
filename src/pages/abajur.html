@@ -237,7 +237,16 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             .slider-dots .dot { width: 8px; height: 8px; }
             .reviews-scroll-hint { display: block !important; }
         }
-    </style>
+        /* Уменьшаем отступы секций на странице Абажура */
+        #abajur-gallery,
+        #founder,
+        #abajur-otzyvy,
+        #abajur-video,
+        #abajur-afisha {
+            padding-top: clamp(32px, 4vw, 56px) !important;
+            padding-bottom: clamp(32px, 4vw, 56px) !important;
+        }
+        </style>
 </head>
 <body id="top">
     {{METRIKA}}
