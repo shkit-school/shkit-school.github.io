@@ -92,7 +92,23 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             .abajur-gallery { grid-template-columns: 1fr; }
         }
 
-        /* ===== ВИДЕО-БЛОК (как на главной) ===== */
+        /* ===== РУКОВОДИТЕЛЬ ===== */
+        .founder { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 40px; align-items: start; margin-top: 24px; }
+        .founder-media { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4/5; box-shadow: var(--shadow-sm); border: 1px solid var(--line); }
+        .founder-media img { width: 100%; height: 100%; object-fit: cover; filter: var(--photo); }
+        .founder-body p { margin-bottom: 10px; color: var(--grey); font-size: 17px; line-height: 1.6; }
+        .founder-body p strong { color: var(--ink); font-weight: 700; }
+        .founder-quote { margin-top: 24px; padding: 20px 24px; border-left: 4px solid var(--coral); background: var(--paper); border-radius: 0 var(--radius) var(--radius) 0; font-size: 18px; font-weight: 600; color: var(--ink); line-height: 1.5; font-style: italic; }
+        @media (max-width: 768px) {
+            .founder { grid-template-columns: 1fr; gap: 24px; }
+            .founder-media { aspect-ratio: 4/5 !important; width: 85%; margin: 0 auto; }
+            .founder-quote { font-size: 16px; padding: 16px 18px; }
+        }
+        #founder { padding-top: 20px !important; }
+        @media (max-width: 768px) { #founder { padding-top: 0 !important; } .founder-media { width: 100% !important; margin: 0 !important; } }
+        .founder-body p:first-of-type { margin-top: 0px !important; }
+
+        /* ===== ВИДЕО-БЛОК ===== */
         .video-slider { position: relative; overflow: hidden; padding: 0; margin: 40px 0; width: 100%; }
         .video-track { display: flex; transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); cursor: grab; width: 100%; }
         .video-item { flex: 0 0 100%; min-width: 100%; max-width: 100%; padding: 0; box-sizing: border-box; display: flex; flex-direction: column; width: 100%; }
@@ -149,7 +165,7 @@ description: "Плейбэк-театр «Абажур»: импровизаци
         }
         .video-progress:hover .video-progress-bar::after, .video-wrap.is-playing .video-progress-bar::after { opacity: 1; }
 
-        /* ===== ОТЗЫВЫ (как на главной) ===== */
+        /* ===== ОТЗЫВЫ ===== */
         .reviews-slider { position: relative; overflow: hidden; padding: 0; margin: 40px 0; width: 100%; }
         .reviews-track { display: flex; transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); cursor: grab; width: 100%; }
         .review-slide { flex: 0 0 100%; min-width: 100%; max-width: 100%; padding: 0; box-sizing: border-box; display: flex; width: 100%; }
@@ -410,6 +426,29 @@ description: "Плейбэк-театр «Абажур»: импровизаци
                     <figure><img src="/assets/img/abajur/photo-4.webp" alt="Перформанс «Абажура» — сцена 4" loading="lazy"></figure>
                     <figure><img src="/assets/img/abajur/photo-5.webp" alt="Перформанс «Абажура» — сцена 5" loading="lazy"></figure>
                     <figure><img src="/assets/img/abajur/photo-6.webp" alt="Перформанс «Абажура» — сцена 6" loading="lazy"></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ РУКОВОДИТЕЛЬ (как на главной) ============ -->
+        <section class="section bg-white" id="founder">
+            <div class="wrap">
+                <span class="kicker anim">Руководитель</span>
+                <h2 class="sec-title anim">Пашнин Глеб Анатольевич<span class="aside">Больше 20 лет помогает детям и взрослым раскрывать свои таланты.</span></h2>
+                <div class="founder">
+                    <div class="founder-media">
+                        <img src="assets/img/boss1.webp" alt="Пашнин Глеб Анатольевич — руководитель Школы кино и театра ШКИТ" loading="lazy">
+                    </div>
+                    <div class="founder-body">
+                        <p>Создатель Школы кино и театра ШКИТ. Руководит школой с 2009 года. Создатель плейбэк-театра «Абажур». В 2019 году окончил обучение по сертифицированной программе «Актёр плейбэк-театра».</p>
+                        <p>Под его началом ученики ШКИТ выпустили <strong>более 500 учебных киноработ и театральных постановок</strong>, становились лауреатами и обладателями Гран-при.</p>
+                        <p>Глеб Анатольевич — режиссёр проектов <strong>«Давай сыграем жизнь»</strong>, <strong>«Магия слов»</strong> и <strong>«Мой бенефис»</strong>, где многие взрослые люди впервые в жизни играют на профессиональной сцене.</p>
+                        <blockquote class="founder-quote">
+                            «Я создавал ШКИТ не ради сцены и аплодисментов. А ради момента, когда человек — ребёнок или взрослый — впервые говорит себе: „У меня получилось“. Сцена здесь не цель. Сцена — инструмент, через который человек встречается с собой. И главный результат — не роль и не приз, а человек, который поверил в себя. Вот здесь мои рукоплескания.
+                            <br><br>
+                            А ещё ШКИТ — это про атмосферу. Здесь на одной волне и дети, и взрослые. И каждый — учится говорить, чувствовать, не бояться. И просто быть собой».
+                        </blockquote>
+                    </div>
                 </div>
             </div>
         </section>
