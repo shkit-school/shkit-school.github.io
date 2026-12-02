@@ -13,15 +13,14 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             position: relative;
             background: var(--ink);
             color: #fff;
-            padding: clamp(64px, 10vw, 120px) 0 clamp(40px, 6vw, 72px);
+            padding: clamp(32px, 4vw, 56px) 0;
             overflow: hidden;
         }
         .abajur-hero::before {
             content: "";
             position: absolute;
             inset: 0;
-            background:
-                radial-gradient(80% 60% at 50% 30%, rgba(232,93,93,.15) 0%, rgba(36,36,36,.9) 70%);
+            background: radial-gradient(80% 60% at 50% 30%, rgba(232,93,93,.15) 0%, rgba(36,36,36,.9) 70%);
             pointer-events: none;
         }
         .abajur-hero .wrap { position: relative; z-index: 1; }
@@ -40,10 +39,9 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             font-size: clamp(17px, 2.2vw, 22px);
             color: rgba(255,255,255,.85);
             max-width: 60ch;
-            margin: 20px 0 32px;
+            margin: 20px 0 0;
             line-height: 1.5;
         }
-        .abajur-hero .btn { margin-top: 8px; }
 
         /* ===== КРУПНОЕ ФОТО ===== */
         .abajur-big-photo {
@@ -194,6 +192,20 @@ description: "Плейбэк-театр «Абажур»: импровизаци
         .video-scroll-hint { display: none; text-align: center; margin: 20px 0 0; color: rgba(255,255,255,.5); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; }
         .video-scroll-hint span { display: block; width: 40px; height: 2px; background: var(--coral); margin: 8px auto 0; }
 
+        /* ===== HERO TAG ===== */
+        .hero-tag {
+            display: inline-block;
+            font-size: 12.5px;
+            font-weight: 700;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            color: #fff;
+            border: 1.5px solid rgba(255,255,255,.5);
+            border-radius: 999px;
+            padding: 8px 18px;
+            margin-bottom: 26px;
+        }
+
         @media (min-width: 769px) {
             .video-item { flex: 0 0 33.3333%; min-width: 33.3333%; max-width: 33.3333%; padding: 0 10px; }
             .review-slide { flex: 0 0 50%; min-width: 50%; max-width: 50%; padding: 0 15px; }
@@ -237,51 +249,70 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             .slider-dots .dot { width: 8px; height: 8px; }
             .reviews-scroll-hint { display: block !important; }
         }
+
         /* Уменьшаем отступы секций на странице Абажура */
         #abajur-gallery,
         #founder,
         #abajur-otzyvy,
         #abajur-video,
-        #abajur-afisha {
+        #abajur-afisha,
+        #abajur-about,
+        #abajur-what,
+        #abajur-obuchenie {
             padding-top: clamp(32px, 4vw, 56px) !important;
             padding-bottom: clamp(32px, 4vw, 56px) !important;
         }
-        </style>
+    </style>
 </head>
 <body id="top">
     {{METRIKA}}
     <a class="skip-link" href="#main">К основному содержимому</a>
 
-    {{HEADER}}
+    <!-- ============ ШАПКА (для Абажура) ============ -->
+    <header class="header" id="header">
+        <div class="wrap header-inner">
+            <a class="logo" href="/" aria-label="ШКИТ — на главную">
+                <img src="/assets/img/logo.png" alt="ШКИТ" width="44" height="44">
+                <span><b>ШКИТ</b><span>Школа кино и театра</span></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#abajur-about">О театре</a>
+                <a href="#abajur-afisha">Афиша</a>
+                <a href="#abajur-otzyvy">Отзывы</a>
+                <a href="#abajur-obuchenie">Обучение</a>
+                <a href="#contacts">Контакты</a>
+                <a class="header-phone" href="tel:+79043030402">+7 904 303 04 02</a>
+                <a class="m-phone" href="tel:+79043030402">+7 904 303 04 02</a>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
 
     <main id="main" tabindex="-1">
 
-        <!-- ============ HERO ============ -->
+        <!-- ============ 1. HERO ============ -->
         <section class="abajur-hero">
             <div class="wrap">
                 <div class="crumbs">
                     <a href="/">Главная</a> · Плейбэк-театр «Абажур»
                 </div>
+                <span class="hero-tag anim">Челябинск · с 2019 года</span>
                 <h1 class="anim">Плейбэк-театр «Абажур»</h1>
                 <p class="lead anim" data-delay="120">
                     Театр, где играют вашу жизнь. Без сценария, без репетиций — только вы, ведущий, музыкант и актёры, готовые услышать и отразить вашу историю.
                 </p>
-                <button type="button" class="btn btn--lg anim" data-delay="240" id="abajur-buy-btn">
-                    Купить билет →
-                </button>
             </div>
         </section>
 
-        <!-- ============ КРУПНОЕ ФОТО ============ -->
-        <figure class="abajur-big-photo">
-            <img src="/assets/img/perf2.webp"
-                 alt="Перформанс плейбэк-театра «Абажур»"
-                 width="1920" height="1080" fetchpriority="high">
-        </figure>
-
-        <!-- ============ КРАТКОЕ ОПИСАНИЕ ============ -->
-        <section class="section bg-white">
+        <!-- ============ 2. О НАС (краткое описание) ============ -->
+        <section class="section bg-white" id="abajur-about">
             <div class="wrap">
+                <span class="kicker anim">О нас</span>
+                <h2 class="sec-title anim">Плейбэк-театр «Абажур»<span class="aside">Театр, где играют вашу жизнь.</span></h2>
                 <div class="abajur-desc anim">
                     <p>
                         «Абажур» — это плейбэк-театр. Здесь не играют выученных пьес. Здесь играют саму жизнь — ту, что прямо сейчас пульсирует в сердцах зрителей. Вы рассказываете историю, ведущий помогает оформить чувство, а актёры и музыкант тут же, без единой репетиции, воплощают её на сцене.
@@ -293,7 +324,14 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             </div>
         </section>
 
-        <!-- ============ АФИША ============ -->
+        <!-- Крупное фото -->
+        <figure class="abajur-big-photo">
+            <img src="/assets/img/perf2.webp"
+                 alt="Перформанс плейбэк-театра «Абажур»"
+                 width="1920" height="1080" fetchpriority="high">
+        </figure>
+
+        <!-- ============ 3. АФИША ============ -->
         <section class="section bg-paper" id="abajur-afisha">
             <div class="wrap">
                 <span class="kicker anim">Афиша</span>
@@ -308,25 +346,7 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             </div>
         </section>
 
-        <!-- ============ ПОДРОБНОЕ ОПИСАНИЕ ============ -->
-        <section class="section bg-white">
-            <div class="wrap">
-                <div class="abajur-desc anim">
-                    <h2>Что такое плейбэк-театр?</h2>
-                    <p>
-                        Плейбэк-театр (от англ. <em>playback</em> — «играть обратно») — это форма импровизационного театра, где зрители рассказывают свои истории, а актёры сразу, без подготовки, разыгрывают их на сцене. Здесь нет четвёртой стены, нет заученных ролей и нет «правильного» способа играть.
-                    </p>
-                    <p>
-                        Ведущий (кондуктор) помогает рассказчику оформить чувство в историю, музыкант создаёт атмосферу, а актёры — через метафору, движение, голос — возвращают вам вашу историю, но уже преображённой. Так работает «Абажур».
-                    </p>
-                    <p>
-                        Это не терапия и не развлечение в чистом виде. Это встреча. С собой, с другими, с чем-то большим. После каждого перформанса зрители уходят с ощущением, что их услышали — и это редкое чувство в современном мире.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ ВИДЕО ============ -->
+        <!-- ============ 4. ВИДЕО ============ -->
         <section class="section bg-dark" id="abajur-video">
             <div class="wrap">
                 <span class="kicker anim">Видео</span>
@@ -350,7 +370,7 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             </div>
         </section>
 
-        <!-- ============ ОТЗЫВЫ ============ -->
+        <!-- ============ 5. ОТЗЫВЫ ============ -->
         <section class="section bg-white" id="abajur-otzyvy">
             <div class="wrap">
                 <span class="kicker anim">Отзывы</span>
@@ -422,7 +442,25 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             </div>
         </section>
 
-        <!-- ============ ГАЛЕРЕЯ 3×2 ============ -->
+        <!-- ============ 6. ЧТО ТАКОЕ ПЛЕЙБЭК-ТЕАТР? ============ -->
+        <section class="section bg-paper" id="abajur-what">
+            <div class="wrap">
+                <div class="abajur-desc anim">
+                    <h2>Что такое плейбэк-театр?</h2>
+                    <p>
+                        Плейбэк-театр (от англ. <em>playback</em> — «играть обратно») — это форма импровизационного театра, где зрители рассказывают свои истории, а актёры сразу, без подготовки, разыгрывают их на сцене. Здесь нет четвёртой стены, нет заученных ролей и нет «правильного» способа играть.
+                    </p>
+                    <p>
+                        Ведущий (кондуктор) помогает рассказчику оформить чувство в историю, музыкант создаёт атмосферу, а актёры — через метафору, движение, голос — возвращают вам вашу историю, но уже преображённой. Так работает «Абажур».
+                    </p>
+                    <p>
+                        Это не терапия и не развлечение в чистом виде. Это встреча. С собой, с другими, с чем-то большим. После каждого перформанса зрители уходят с ощущением, что их услышали — и это редкое чувство в современном мире.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 7. АТМОСФЕРА (галерея) ============ -->
         <section class="section bg-dark" id="abajur-gallery">
             <div class="wrap">
                 <span class="kicker anim">Фото</span>
@@ -439,7 +477,24 @@ description: "Плейбэк-театр «Абажур»: импровизаци
             </div>
         </section>
 
-        <!-- ============ РУКОВОДИТЕЛЬ (как на главной) ============ -->
+        <!-- ============ 8. ОБУЧЕНИЕ ============ -->
+        <section class="section bg-white" id="abajur-obuchenie">
+            <div class="wrap">
+                <span class="kicker anim">Обучение</span>
+                <h2 class="sec-title anim">Хотите играть в «Абажуре»?<span class="aside">Плейбэк-театр — это не только сцена. Это школа слушания, импровизации и присутствия.</span></h2>
+                <div class="abajur-desc anim">
+                    <p>
+                        В «Абажуре» можно не только смотреть перформансы, но и учиться играть. Мы проводим тренинги по плейбэк-театру для всех, кто хочет освоить импровизацию, научиться слышать другого и выходить на сцену без страха.
+                    </p>
+                    <p>
+                        Форматы: групповые тренинги, интенсивы, индивидуальные занятия. Подробности — по телефону или в заявке.
+                    </p>
+                    <button type="button" class="btn" data-popup="zapis-popup-global">Оставить заявку</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 9. РУКОВОДИТЕЛЬ ============ -->
         <section class="section bg-white" id="founder">
             <div class="wrap">
                 <span class="kicker anim">Руководитель</span>
@@ -458,6 +513,19 @@ description: "Плейбэк-театр «Абажур»: импровизаци
                             А ещё ШКИТ — это про атмосферу. Здесь на одной волне и дети, и взрослые. И каждый — учится говорить, чувствовать, не бояться. И просто быть собой».
                         </blockquote>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ КОНТАКТЫ (якорь для меню) ============ -->
+        <section class="section bg-white" id="contacts">
+            <div class="wrap">
+                <span class="kicker anim">Контакты</span>
+                <h2 class="sec-title anim">Как к нам попасть?</h2>
+                <div class="abajur-desc anim" style="margin-top: 20px;">
+                    <p><b>Адрес:</b> Челябинск, проспект Ленина, 83, офис 509 (вход с ул. Тернопольской, 5 этаж)</p>
+                    <p><b>Телефон:</b> <a href="tel:+79043030402">+7 904 303 04 02</a></p>
+                    <p><b>Почта:</b> <a href="mailto:art-pashnin@yandex.ru">art-pashnin@yandex.ru</a></p>
                 </div>
             </div>
         </section>
@@ -523,19 +591,6 @@ description: "Плейбэк-театр «Абажур»: импровизаци
       document.addEventListener('videos-ready', initSliders);
       setTimeout(initSliders, 1000);
     })();
-    </script>
-
-    <!-- Кнопка «Купить билет» — скролл к афише -->
-    <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      var btn = document.getElementById('abajur-buy-btn');
-      var target = document.getElementById('abajur-afisha');
-      if (btn && target) {
-        btn.addEventListener('click', function () {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
-      }
-    });
     </script>
 </body>
 </html>
