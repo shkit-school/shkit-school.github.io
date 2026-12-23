@@ -72,9 +72,10 @@ function build() {
     copyDir(path.join(__dirname, 'assets'), path.join(PUBLIC_DIR, 'assets'));
 
     console.log('Copying root files (sitemap, robots, .nojekyll)...');
-    copyFileIfExists(path.join(__dirname, 'sitemap.xml'), path.join(PUBLIC_DIR, 'sitemap.xml'));
-    copyFileIfExists(path.join(__dirname, 'robots.txt'), path.join(PUBLIC_DIR, 'robots.txt'));
-    copyFileIfExists(path.join(__dirname, '.nojekyll'), path.join(PUBLIC_DIR, '.nojekyll'));
+copyFileIfExists(path.join(__dirname, 'sitemap.xml'), path.join(PUBLIC_DIR, 'sitemap.xml'));
+copyFileIfExists(path.join(__dirname, 'robots.txt'), path.join(PUBLIC_DIR, 'robots.txt'));
+copyFileIfExists(path.join(__dirname, 'llms.txt'), path.join(PUBLIC_DIR, 'llms.txt'));
+copyFileIfExists(path.join(__dirname, '.nojekyll'), path.join(PUBLIC_DIR, '.nojekyll'));
 
     if (!fs.existsSync(PAGES_DIR)) {
         console.log('Folder src/pages/ is empty. Nothing to build.');
